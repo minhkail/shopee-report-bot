@@ -1,0 +1,7 @@
+Danh sách các thư viện bên ngoài cần để chạy bot
+
+Cài đặt bằng lệnh: pip install -r requirements.txt
+
+requests
+schedule
+pyTelegramBotAPI
